@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About SQL Language</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #ffdd59, #ff9a9e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px 80px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #ffdd59;
+            text-align: center;
+            margin: 80px 0 50px;
+            text-shadow: 0 0 15px rgba(255, 221, 89, 0.6);
+            border-bottom: 3px solid rgba(255, 221, 89, 0.3);
+            padding-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #ff9a9e;
+            margin: 60px 0 30px;
+            padding-left: 25px;
+            border-left: 5px solid #ff9a9e;
+            text-shadow: 0 0 10px rgba(255, 154, 158, 0.5);
+        }
+
+        p, ul {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        .highlight {
+            color: #ffdd59;
+            font-weight: bold;
+        }
+
+        strong, b {
+            color: #ffdd59;
+        }
+
+        .code-block {
+            background: rgba(0, 255, 136, 0.1);
+            border-left: 5px solid #00ff88;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: rgba(0, 0, 0, 0.5);
+            margin-top: 80px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px 60px;
+            }
+            h2 { font-size: 2rem; margin: 60px 0 40px; }
+            h3 { font-size: 1.5rem; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🗄️ SQL Programming Language</h1>
+        <p class="subtitle">"Structured Query Language - The Language of Databases"</p>
+    </header>
+
+    <div class="container">
+        <h2>About SQL</h2>
+        <p><span class="highlight">SQL</span> (Structured Query Language) is a standard language for managing and manipulating relational databases. Developed in the 1970s at IBM, SQL has become the universal language for database operations across all major database systems like MySQL, PostgreSQL, Oracle, SQL Server, and SQLite.</p>
+        <p>SQL is declarative, meaning you specify <strong>what</strong> data you want rather than <strong>how</strong> to get it. It's used for creating, reading, updating, and deleting data (CRUD operations) in relational databases.</p>
+
+        <h3>Key Characteristics of SQL:</h3>
+        <div class="features">
+            <div class="card">
+                <h4>Declarative</h4>
+                <p>Describe desired results; database engine handles optimization.</p>
+            </div>
+            <div class="card">
+                <h4>Standardized</h4>
+                <p>ANSI/ISO standard with broad industry adoption.</p>
+            </div>
+            <div class="card">
+                <h4>Relational</h4>
+                <p>Works with tables, rows, columns, and relationships.</p>
+            </div>
+            <div class="card">
+                <h4>Scalable</h4>
+                <p>Handles small apps to enterprise-scale databases.</p>
+            </div>
+        </div>
+
+        <h3>SQL Categories:</h3>
+        <ul>
+            <li><strong>Data Definition Language (DDL):</strong> CREATE, ALTER, DROP (schema management)</li>
+            <li><strong>Data Manipulation Language (DML):</strong> SELECT, INSERT, UPDATE, DELETE (data operations)</li>
+            <li><strong>Data Control Language (DCL):</strong> GRANT, REVOKE (permissions)</li>
+            <li><strong>Transaction Control Language (TCL):</strong> COMMIT, ROLLBACK (transactions)</li>
+        </ul>
+
+        <h2>Core SQL Concepts</h2>
+
+        <h3>1. Tables & Schemas</h3>
+        <p>Databases organize data into <strong>tables</strong> with rows (records) and columns (fields). Schemas define table structure.</p>
+
+        <h3>Example - CREATE TABLE:</h3>
+        <div class="code-block">CREATE TABLE employees (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE,
+    hire_date DATE,
+    salary DECIMAL(10,2)
+);
+        </div>
+
+        <h3>2. SELECT Queries</h3>
+        <p>The most fundamental SQL command to retrieve data with powerful filtering, sorting, and aggregation.</p>
+
+        <h3>Example - Basic SELECT:</h3>
+        <div class="code-block">SELECT first_name, last_name, salary
+FROM employees
+WHERE salary > 50000
+ORDER BY salary DESC
+LIMIT 10;
+        </div>
+
+        <h3>3. JOIN Operations</h3>
+        <p>Combine data from multiple tables based on related columns.</p>
+
+        <h3>Example - INNER JOIN:</h3>
+        <div class="code-block">SELECT e.first_name, d.department_name
+FROM employees e
+INNER JOIN departments d ON e.department_id = d.id
+WHERE d.department_name = 'Engineering';
+        </div>
+
+        <h3>4. Aggregate Functions</h3>
+        <p>Perform calculations on groups of rows (COUNT, SUM, AVG, MIN, MAX).</p>
+
+        <h3>Example - Aggregation:</h3>
+        <div class="code-block">SELECT 
+    department_id,
+    COUNT(*) as employee_count,
+    AVG(salary) as avg_salary,
+    MAX(salary) as highest_salary
+FROM employees
+GROUP BY department_id
+HAVING COUNT(*) > 5;
+        </div>
+
+        <h3>5. INSERT, UPDATE, DELETE</h3>
+        <p>Standard DML operations for data modification.</p>
+
+        <h3>Example - INSERT:</h3>
+        <div class="code-block">INSERT INTO employees (first_name, last_name, email, salary, hire_date)
+VALUES 
+    ('John', 'Doe', 'john.doe@company.com', 65000.00, '2024-01-15'),
+    ('Jane', 'Smith', 'jane.smith@company.com', 72000.00, '2023-06-22');
+        </div>
+
+        <h2>SQL Applications</h2>
+        <p>SQL powers virtually every modern application that stores data:</p>
+
+        <h3>1. Web Applications</h3>
+        <p>Backend databases for e-commerce, social media, CMS (WordPress, Shopify).</p>
+
+        <h3>2. Business Intelligence</h3>
+        <p>Data warehouses, reporting, analytics dashboards (Tableau, Power BI).</p>
+
+        <h3>3. Enterprise Systems</h3>
+        <p>ERP, CRM, HR systems (SAP, Salesforce, Oracle ERP).</p>
+
+        <h3>4. Mobile Apps</h3>
+        <p>SQLite for local storage in Android/iOS apps.</p>
+
+        <h3>5. Big Data</h3>
+        <p>Data lakes, ETL processes, distributed SQL (Google BigQuery, Snowflake).</p>
+
+        <h3>6. Financial Systems</h3>
+        <p>Banking, trading platforms, payment processing.</p>
+
+        <h2>Popular SQL Databases</h2>
+        <div class="features">
+            <div class="card">
+                <h4>MySQL</h4>
+                <p>Open-source, widely used for web apps.</p>
+            </div>
+            <div class="card">
+                <h4>PostgreSQL</h4>
+                <p>Advanced features, JSON support, open-source.</p>
+            </div>
+            <div class="card">
+                <h4>SQL Server</h4>
+                <p>Microsoft enterprise solution.</p>
+            </div>
+            <div class="card">
+                <h4>Oracle</h4>
+                <p>Enterprise-grade, high-performance.</p>
+            </div>
+        </div>
+
+        <h2>Benefits of SQL</h2>
+        <ul>
+            <li><strong>Universal Standard:</strong> Works across all relational databases</li>
+            <li><strong>Easy to Learn:</strong> English-like syntax, intuitive commands</li>
+            <li><strong>Powerful:</strong> Handles complex queries, joins, analytics</li>
+            <li><strong>Fast:</strong> Optimized query engines, indexing</li>
+            <li><strong>Scalable:</strong> From small apps to petabyte-scale data warehouses</li>
+            <li><strong>ACID Compliant:</strong> Ensures data integrity and consistency</li>
+            <li><strong>Integration:</strong> Works with every programming language</li>
+        </ul>
+
+        <h3>Advanced SQL Features:</h3>
+        <ul>
+            <li>Window Functions (ROW_NUMBER, RANK, LAG/LEAD)</li>
+            <li>Common Table Expressions (CTE)</li>
+            <li>JSON/XML Support</li>
+            <li>Full-Text Search</li>
+            <li>Spatial Data (GIS)</li>
+            <li>Stored Procedures & Triggers</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>© 2024 SQL Programming Guide - Query the World</p>
+    </footer>
+</body>
+</html>

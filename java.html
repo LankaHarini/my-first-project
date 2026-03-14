@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Java Language</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #ffdd59, #ff9a9e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px 80px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #ffdd59;
+            text-align: center;
+            margin: 80px 0 50px;
+            text-shadow: 0 0 15px rgba(255, 221, 89, 0.6);
+            border-bottom: 3px solid rgba(255, 221, 89, 0.3);
+            padding-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #ff9a9e;
+            margin: 60px 0 30px;
+            padding-left: 25px;
+            border-left: 5px solid #ff9a9e;
+            text-shadow: 0 0 10px rgba(255, 154, 158, 0.5);
+        }
+
+        p, ul {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        .highlight {
+            color: #ffdd59;
+            font-weight: bold;
+        }
+
+        strong {
+            color: #ffdd59;
+        }
+
+        .code-block {
+            background: rgba(0, 255, 136, 0.1);
+            border-left: 5px solid #00ff88;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: rgba(0, 0, 0, 0.5);
+            margin-top: 80px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px 60px;
+            }
+            h2 { font-size: 2rem; margin: 60px 0 40px; }
+            h3 { font-size: 1.5rem; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>☕ Java Programming Language</h1>
+        <p class="subtitle">"Write Once, Run Anywhere"</p>
+    </header>
+
+    <div class="container">
+        <h2>About Java</h2>
+        <p>Java is a high-level, object-oriented, platform-independent programming language developed by James Gosling at Sun Microsystems in 1995 (now owned by Oracle).</p>
+        <p>It follows the principle “Write Once, Run Anywhere (WORA)”, meaning a program written in Java can run on any device that has the Java Virtual Machine (JVM).</p>
+
+        <h3>Key Features of Java:</h3>
+        <p>Simple – Easy to learn, especially for those with knowledge of C/C++.</p>
+        <p>Object-Oriented</p>
+        <p>– Based on real-world entities like objects and classes.</p>
+
+        <h3>Platform Independent:</h3>
+        <p>– Compiled into bytecode that runs on the JVM.</p>
+
+        <h3>Secure:</h3>
+        <p>– Provides a safe environment (no explicit pointers, automatic memory management).</p>
+
+        <h3>Robust:</h3>
+        <p>– Strong memory management, exception handling, and type checking.</p>
+
+        <h3>Multithreaded:</h3>
+        <p>– Supports multiple tasks running simultaneously.</p>
+
+        <h3>High Performance:</h3>
+        <p>– Just-In-Time (JIT) compiler makes Java fast.</p>
+
+        <h3>Distributed:</h3>
+        <p>– Supports networking and remote method invocation (RMI).</p>
+
+        <h3>Java Architecture</h3>
+        <p>*Java Compiler (javac) → Converts source code into bytecode.</p>
+        <p>*JVM (Java Virtual Machine) → Executes bytecode on any machine.</p>
+        <p>*JRE (Java Runtime Environment) → Provides libraries and JVM to run programs.</p>
+        <p>*JDK (Java Development Kit) → Full development package (JRE + Compiler + Tools).</p>
+
+        <h3>Java Applications</h3>
+        <p>Desktop Applications</p>
+        <p>(e.g., Eclipse IDE)</p>
+        <p>*Web Applications (e.g., Java Servlets, JSP)</p>
+        <p>*Mobile Applications (Android uses Java/Kotlin)</p>
+        <p>*Enterprise Applications (Banking, ERP Systems)</p>
+
+        <h3>Big Data & Cloud Applications:</h3>
+        <p>*Java is one of the most widely used programming languages because of its simplicity, portability, security, and versatility.</p>
+        <p>*Do you want me to prepare this as a ready-made HTML page with animations and highlights (like the one you asked for Java OOPs concepts), or just keep it as notes/text?</p>
+        <p>Is this conversation helpful so far?</p>
+
+        <h2>OOP Concept</h2>
+        <p>OOP (Object-Oriented Programming) is a programming paradigm that organizes software design around objects instead of functions and logic. Objects are instances of classes, which encapsulate data (attributes) and methods (behaviors).</p>
+        <p>The main OOP concepts are:</p>
+
+        <h3>1.Class</h3>
+        <p>A blueprint/template for creating objects.</p>
+        <p>Defines attributes (data) and methods (functions).</p>
+
+        <h3>Example Program</h3>
+        <div class="code-block">class Car {
+String color;
+    void drive() {
+        System.out.println("Car is driving...");
+    }
+}
+        </div>
+
+        <h3>2. Object:</h3>
+        <p>An instance of a class.</p>
+        <p>Created using the new keyword in Java.</p>
+
+        <h3>Example:</h3>
+        <div class="code-block">Car myCar = new Car();  // object
+myCar.color = "Red";
+myCar.drive();
+        </div>
+
+        <h3>3. Encapsulation:</h3>
+        <p>Wrapping data (variables) and methods (functions) together in a class.</p>
+        <p>Access modifiers (private, public, protected) are used to hide internal details.</p>
+
+        <h3>Example:</h3>
+        <div class="code-block">class BankAccount {
+    private double balance;   // private -> hidden
+
+    public void deposit(double amount)
+     {
+        balance += amount;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+}
+        </div>
+
+        <h3>4. Abstraction:</h3>
+        <p>Hiding implementation details and showing only essential features.</p>
+        <p>Achieved using abstract classes and interfaces in Java.</p>
+
+        <h3>Example:</h3>
+        <div class="code-block">abstract class Shape {
+    abstract void draw();   // only definition
+}
+
+class Circle extends Shape {
+    void draw() {
+        System.out.println("Drawing Circle");
+    }
+}
+        </div>
+
+        <h3>5. Inheritance:</h3>
+        <p>One class can inherit fields and methods from another class.</p>
+        <p>Promotes code reuse.</p>
+
+        <h3>Example:</h3>
+        <div class="code-block">class Animal {
+    void eat() { System.out.println("Eating..."); }
+}
+class Dog extends Animal
+ {
+    void bark() 
+    {
+         System.out.println("Barking..."); }
+}
+        </div>
+
+        <h3>6. Polymorphism:</h3>
+        <p>The ability to take many forms.</p>
+
+        <h3>two type</h3>
+        <p>*Compile-time (Method Overloading) → Same method name, different parameters.</p>
+        <p>*Runtime (Method Overriding) → Child class provides a new definition for a parent method.</p>
+    </div>
+
+    <footer>
+        <p>© 2024 Java Programming Guide</p>
+    </footer>
+</body>
+</html>

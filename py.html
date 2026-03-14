@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Python Language</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #ffdd59, #ff9a9e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px 80px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #ffdd59;
+            text-align: center;
+            margin: 80px 0 50px;
+            text-shadow: 0 0 15px rgba(255, 221, 89, 0.6);
+            border-bottom: 3px solid rgba(255, 221, 89, 0.3);
+            padding-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #ff9a9e;
+            margin: 60px 0 30px;
+            padding-left: 25px;
+            border-left: 5px solid #ff9a9e;
+            text-shadow: 0 0 10px rgba(255, 154, 158, 0.5);
+        }
+
+        p, ul {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        .highlight {
+            color: #ffdd59;
+            font-weight: bold;
+        }
+
+        strong {
+            color: #ffdd59;
+        }
+
+        .code-block {
+            background: rgba(0, 255, 136, 0.1);
+            border-left: 5px solid #00ff88;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            line-height: 1.8;
+            white-space: pre-wrap;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: rgba(0, 0, 0, 0.5);
+            margin-top: 80px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 20px 60px;
+            }
+            h2 { font-size: 2rem; margin: 60px 0 40px; }
+            h3 { font-size: 1.5rem; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Python Programming Language</h1>
+        <p class="subtitle">"Programming isn't about what you know;it's about what you can figure out."</p>
+    </header>
+
+    <div class="container">
+        <h2>About Python</h2>
+        <p><b>Python is a high-level, interpreted, object-oriented programming language, initially released in 1991 by Guido van Rossum. It is known for its emphasis on code readability, employing clear and concise syntax that often uses English keywords and minimal punctuation</b>.</p>
+
+        <h3>Key characteristics of Python:</h3>
+        <h3>Interpreted:</h3>
+        <p>– Python code is executed directly by an interpreter, eliminating the need for a separate compilation step. This facilitates a rapid edit-test-debug cycle.</p>
+
+        <h3>High-level:</h3>
+        <p>– It abstracts away complex details like memory management, allowing developers to focus on problem-solving.</p>
+
+        <h3>Object-oriented::</h3>
+        <p>– Python supports object-oriented programming paradigms, including classes, objects, inheritance, and polymorphism. It also supports other paradigms like procedural and functional programming.</p>
+
+        <h3>Dynamic typing:</h3>
+        <p>– Variables do not require explicit type declarations, and their types are determined at runtime.</p>
+
+        <h3>Extensive standard library:</h3>
+        <p>– Python boasts a vast collection of pre-built modules and packages, offering reusable code for a wide range of tasks and reducing development time..</p>
+
+        <h3>Beginner-friendly:</h3>
+        <p>– Its simple and readable syntax makes it an ideal language for learning programming concepts..</p>
+
+        <h3>Common applications of Python:</h3>
+        <p>*Web development: Used for building server-side web applications and frameworks (e.g., Django, Flask)..</p>
+        <p>*Data science and machine learning: Widely used for data analysis, visualization, and developing machine learning models (e.g., NumPy, Pandas, Scikit-learn, TensorFlow)..</p>
+        <p>*Automation and scripting: Excellent for automating repetitive tasks, system administration, and creating utility scripts.</p>
+        <p>*Software development: Employed in various software development contexts, including desktop applications and backend services.</p>
+
+        <h2>Syntax</h2>
+        <p>Python is meant to be an easily readable language. Its formatting is visually uncluttered and often uses English keywords where other languages use punctuation. Unlike many other languages, it does not use curly brackets to delimit blocks, and semicolons after statements are allowed but rarely used. It has fewer syntactic exceptions and special cases than C or Pascal.</p>
+
+        <h3>1.Indentation</h3>
+        <p>Python uses whitespace indentation, rather than curly brackets or keywords, to delimit blocks. An increase in indentation comes after certain statements; a decrease in indentation signifies the end of the current block.<br>Thus, the program's visual structure accurately represents its semantic structure. This feature is sometimes termed the off-side rule. Some other languages use indentation this way; but in most, indentation has no semantic meaning. The recommended indent size is four spaces.</p>
+
+        <h3>Example Program</h3>
+        <div class="code-block"># This is a simple program to check if a number is positive, negative, or zero.
+
+number = int(input("Enter a number: "))
+
+if number > 0:
+    print("The number is positive.") # This line is indented, belonging to the 'if' block.
+elif number < 0:
+    print("The number is negative.") # This line is indented, belonging to the 'elif' block.
+else:
+    print("The number is zero.") # This line is indented, belonging to the 'else' block.
+
+print("Program finished.") # This line is not indented, it's outside the conditional blocks.
+        </div>
+
+        <h3>2.Methods:</h3>
+        <p>A method in object-oriented programming (OOP) is a procedure associated with an object, and generally also a message. An object consists of state data and behavior; these compose an interface, which specifies how the object may be used. A method is a behavior of an object parametrized by a user.</p>
+        <p>Data is represented as properties of the object, and behaviors are represented as methods. For example, a Window object could have methods such as open and close, while its state (whether it is open or closed at any given point in time) would be a property.</p>
+
+        <h3>example</h3>
+        <div class="code-block">class Animal:
+    species = "Mammal"
+
+    @classmethod
+    def get_species(cls):  # Class method
+        return f"This is a {cls.species}."
+
+print(Animal.get_species())
+        </div>
+
+        <h3>3.Overriding and overloading:</h3>
+        <p>Method overriding occurs in inheritance when a subclass provides a specific implementation for a method that is already defined in its superclass. The method in the subclass has the same name, parameters, and return type as the method in the superclass. When the method is called on an object of the subclass, the subclass's implementation is executed instead of the superclass's. This allows subclasses to customize the behavior of inherited methods.</p>
+
+        <h3>example</h3>
+        <div class="code-block">class Calculator:
+    def add(self, a, b, c=0):  # c has a default value of 0 
+        return a + b + c
+
+calc = Calculator()
+
+print(calc.add(5, 10))        # Output: 15 (c defaults to 0)
+print(calc.add(5, 10, 20))    # Output: 35
+        </div>
+
+        <h2>4.Arithmetic operations:</h2>
+        <p>Python includes conventional symbols for arithmetic operators (+, -, *, /), the floor-division operator //, and the modulo operator %. (With the modulo operator, a remainder can be negative, e.g., 4 % -3 == -2.) Python also offers the ** symbol for exponentiation, e.g. 5**3 == 125 and 9**0.5 == 3.0; it also offers the matrix‑multiplication operator @ .[107] These operators work as in traditional mathematics; with the same precedence rules, the infix operators + and - can also be unary, to represent positive and negative numbers respectively..</p>
+
+        <h3>example</h3>
+        <div class="code-block"># Addition
+result_add = 10 +  5
+print(f"10 +  5 = {result_add}")
+
+# Subtraction
+result_sub = 20 -  7
+print(f"20 -  7 = {result_sub}")
+
+# Multiplication
+result_mul = 4  *  6
+print(f"4  *  6 = {result_mul}")
+
+# Division (float division)
+result_div = 15 /  4
+print(f"15 /  4 = {result_div}")
+
+# Floor Division (integer division, discards fractional part)
+result_floor_div = 15 // 4
+print(f"15 // 4 = {result_floor_div}")
+
+# Modulus (remainder of division)
+result_mod = 17 %  5
+print(f"17 %  5 = {result_mod}")
+
+# Exponentiation
+result_exp = 2  ** 3
+print(f"2  ** 3 = {result_exp}")
+
+# Expressions with multiple operators and parentheses
+complex_expression = (10 +  5) *  2 -  8 /  4
+print(f"(10 +  5) *  2 -  8 /  4 = {complex_expression}")
+
+# Using variables in expressions
+x = 7
+y = 3
+variable_expression = x *  y + (x -  y)
+print(f"x *  y + (x -  y) with x={x}, y={y} = {variable_expression}")
+        </div>
+    </div>
+
+    <footer>
+        <p>Learn Python - The most versatile programming language</p>
+    </footer>
+</body>
+</html>s
